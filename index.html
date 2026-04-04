@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Automation for UK Businesses | Stop Losing Leads, Start Growing</title>
+<meta name="description" content="We build AI chatbots, workflow automation, and email systems that save UK businesses 20+ hours per week. Book a free AI audit today.">
+<style>
+:root {
+  --navy: #0a1628;
+  --deep: #111d33;
+  --blue: #2563eb;
+  --blue-light: #3b82f6;
+  --blue-glow: rgba(37,99,235,0.15);
+  --white: #ffffff;
+  --gray-100: #f1f5f9;
+  --gray-200: #e2e8f0;
+  --gray-400: #94a3b8;
+  --gray-500: #64748b;
+  --text: #cbd5e1;
+  --green: #22c55e;
+  --radius: 12px;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: var(--text); background: var(--navy); line-height: 1.6; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+a { color: var(--blue-light); text-decoration: none; }
+
+/* NAV */
+nav { position: fixed; top:0; left:0; right:0; z-index:100; background: rgba(10,22,40,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.05); }
+nav .container { display:flex; justify-content:space-between; align-items:center; height:64px; }
+nav .logo { font-size:1.25rem; font-weight:700; color:var(--white); }
+nav .logo span { color:var(--blue-light); }
+nav .nav-links { display:flex; gap:28px; align-items:center; }
+nav .nav-links a { color:var(--gray-400); font-size:0.9rem; transition:color 0.2s; }
+nav .nav-links a:hover { color:var(--white); }
+.btn { display:inline-block; background:var(--blue); color:var(--white); padding:12px 28px; border-radius:8px; font-weight:600; font-size:0.95rem; transition:all 0.2s; border:none; cursor:pointer; }
+.btn:hover { background:var(--blue-light); transform:translateY(-1px); box-shadow:0 4px 20px rgba(37,99,235,0.4); }
+.btn-outline { background:transparent; border:1px solid var(--gray-400); color:var(--white); }
+.btn-outline:hover { border-color:var(--blue-light); background:var(--blue-glow); }
+.btn-sm { padding:8px 18px; font-size:0.85rem; }
+
+/* HERO */
+.hero { padding:140px 0 100px; text-align:center; background: linear-gradient(180deg, var(--navy) 0%, var(--deep) 100%); position:relative; overflow:hidden; }
+.hero::before { content:''; position:absolute; top:-200px; left:50%; transform:translateX(-50%); width:800px; height:800px; background:radial-gradient(circle, rgba(37,99,235,0.08) 0%, transparent 70%); pointer-events:none; }
+.hero h1 { font-size:clamp(2rem,5vw,3.5rem); font-weight:800; color:var(--white); max-width:800px; margin:0 auto 20px; line-height:1.15; }
+.hero h1 span { background:linear-gradient(135deg, var(--blue-light), #818cf8); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+.hero p { font-size:1.2rem; max-width:600px; margin:0 auto 36px; color:var(--gray-400); }
+.hero-buttons { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; }
+.hero-stats { display:flex; gap:48px; justify-content:center; margin-top:60px; flex-wrap:wrap; }
+.hero-stats .stat { text-align:center; }
+.hero-stats .stat-number { font-size:2rem; font-weight:800; color:var(--white); }
+.hero-stats .stat-label { font-size:0.85rem; color:var(--gray-500); margin-top:4px; }
+
+/* SECTIONS */
+section { padding:80px 0; }
+.section-title { text-align:center; margin-bottom:56px; }
+.section-title h2 { font-size:2rem; font-weight:700; color:var(--white); margin-bottom:12px; }
+.section-title p { color:var(--gray-400); max-width:550px; margin:0 auto; }
+.bg-deep { background:var(--deep); }
+
+/* SERVICES */
+.services-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:24px; }
+.service-card { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06); border-radius:var(--radius); padding:32px 24px; transition:all 0.3s; }
+.service-card:hover { border-color:var(--blue); background:var(--blue-glow); transform:translateY(-4px); }
+.service-icon { font-size:2.2rem; margin-bottom:16px; }
+.service-card h3 { color:var(--white); font-size:1.1rem; margin-bottom:8px; }
+.service-card p { font-size:0.9rem; color:var(--gray-400); }
+
+/* HOW IT WORKS */
+.steps { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:32px; counter-reset:step; }
+.step { text-align:center; position:relative; }
+.step-number { width:56px; height:56px; background:var(--blue-glow); border:2px solid var(--blue); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 20px; font-size:1.3rem; font-weight:800; color:var(--blue-light); }
+.step h3 { color:var(--white); margin-bottom:8px; }
+.step p { font-size:0.9rem; color:var(--gray-400); }
+
+/* PRICING */
+.pricing-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:24px; align-items:start; }
+.price-card { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06); border-radius:var(--radius); padding:36px 28px; position:relative; transition:all 0.3s; }
+.price-card:hover { border-color:rgba(255,255,255,0.12); }
+.price-card.featured { border-color:var(--blue); background: linear-gradient(180deg, rgba(37,99,235,0.08) 0%, rgba(37,99,235,0.02) 100%); }
+.price-badge { position:absolute; top:-12px; left:50%; transform:translateX(-50%); background:var(--blue); color:white; font-size:0.75rem; font-weight:700; padding:4px 16px; border-radius:20px; text-transform:uppercase; letter-spacing:0.5px; }
+.price-card h3 { color:var(--white); font-size:1.2rem; margin-bottom:4px; }
+.price-card .price { font-size:2.2rem; font-weight:800; color:var(--white); margin:16px 0 4px; }
+.price-card .price span { font-size:0.9rem; font-weight:400; color:var(--gray-500); }
+.price-card .price-desc { font-size:0.85rem; color:var(--gray-500); margin-bottom:24px; }
+.price-card ul { list-style:none; margin-bottom:28px; }
+.price-card ul li { padding:6px 0; font-size:0.9rem; color:var(--gray-400); }
+.price-card ul li::before { content:'✓ '; color:var(--green); font-weight:700; }
+
+/* TESTIMONIALS */
+.testimonials-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:24px; }
+.testimonial { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.06); border-radius:var(--radius); padding:28px; }
+.testimonial .stars { color:#fbbf24; font-size:1.1rem; margin-bottom:12px; }
+.testimonial blockquote { font-size:0.95rem; color:var(--text); margin-bottom:16px; font-style:italic; }
+.testimonial .author { font-size:0.85rem; }
+.testimonial .author strong { color:var(--white); }
+.testimonial .author span { color:var(--gray-500); }
+
+/* FAQ */
+.faq-list { max-width:700px; margin:0 auto; }
+.faq-item { border-bottom:1px solid rgba(255,255,255,0.06); }
+.faq-question { width:100%; background:none; border:none; color:var(--white); font-size:1rem; font-weight:600; padding:20px 0; text-align:left; cursor:pointer; display:flex; justify-content:space-between; align-items:center; font-family:inherit; }
+.faq-question:hover { color:var(--blue-light); }
+.faq-question::after { content:'+'; font-size:1.4rem; color:var(--gray-500); transition:transform 0.2s; }
+.faq-item.open .faq-question::after { content:'−'; }
+.faq-answer { max-height:0; overflow:hidden; transition:max-height 0.3s ease; }
+.faq-answer p { padding:0 0 20px; font-size:0.9rem; color:var(--gray-400); }
+
+/* CTA */
+.cta-section { text-align:center; padding:80px 0; }
+.cta-section h2 { font-size:2rem; font-weight:700; color:var(--white); margin-bottom:12px; }
+.cta-section p { color:var(--gray-400); max-width:500px; margin:0 auto 32px; }
+
+/* FOOTER */
+footer { padding:40px 0; border-top:1px solid rgba(255,255,255,0.06); text-align:center; font-size:0.85rem; color:var(--gray-500); }
+
+/* MOBILE */
+@media (max-width:768px) {
+  nav .nav-links a:not(.btn) { display:none; }
+  .hero { padding:110px 0 60px; }
+  .hero-stats { gap:24px; }
+  .hero-stats .stat-number { font-size:1.5rem; }
+  section { padding:60px 0; }
+  .pricing-grid { grid-template-columns:1fr; max-width:400px; margin:0 auto; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+<div class="container">
+  <div class="logo">⚡ Auto<span>mate</span>AI</div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a href="#cta" class="btn btn-sm">Free AI Audit →</a>
+  </div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container">
+  <h1>Your Business Should Run <span>While You Sleep</span></h1>
+  <p>We build AI chatbots, automated workflows, and smart email systems that capture leads, delight customers, and save you 20+ hours a week.</p>
+  <div class="hero-buttons">
+    <a href="#cta" class="btn">Get Your Free AI Audit →</a>
+    <a href="#services" class="btn btn-outline">See How It Works</a>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-number">40%</div><div class="stat-label">More Bookings</div></div>
+    <div class="stat"><div class="stat-number">&lt;5 min</div><div class="stat-label">Lead Response Time</div></div>
+    <div class="stat"><div class="stat-number">8.4×</div><div class="stat-label">Average ROI</div></div>
+  </div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="bg-deep">
+<div class="container">
+  <div class="section-title">
+    <h2>What We Build</h2>
+    <p>Done-for-you AI solutions that work 24/7 — no technical knowledge required on your end.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🤖</div>
+      <h3>AI Chatbots</h3>
+      <p>Smart bots that answer customer questions, capture leads, and book appointments — even at 2am on a Sunday.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">⚡</div>
+      <h3>Workflow Automation</h3>
+      <p>Connect your apps and kill repetitive tasks. New lead? Auto-added to CRM, emailed, and your team is notified — instantly.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📧</div>
+      <h3>Email Automation</h3>
+      <p>Welcome sequences, follow-ups, and re-engagement campaigns that nurture leads into paying customers on autopilot.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📊</div>
+      <h3>Lead Generation</h3>
+      <p>Capture, score, and route leads automatically. Never miss an enquiry or let a hot lead go cold again.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+<div class="container">
+  <div class="section-title">
+    <h2>How It Works</h2>
+    <p>From first call to live automation in as little as 5 working days.</p>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-number">1</div>
+      <h3>Free AI Audit</h3>
+      <p>We analyse your website, processes, and customer journey. You get a personalised report showing exactly where AI can save you time and money.</p>
+    </div>
+    <div class="step">
+      <div class="step-number">2</div>
+      <h3>We Build It</h3>
+      <p>Our team builds your chatbot, automations, and email sequences. You approve everything before it goes live. No surprises.</p>
+    </div>
+    <div class="step">
+      <div class="step-number">3</div>
+      <h3>You Grow</h3>
+      <p>Sit back while AI handles enquiries, follows up with leads, and keeps your business running 24/7. We monitor and optimise monthly.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="bg-deep">
+<div class="container">
+  <div class="section-title">
+    <h2>Simple, Transparent Pricing</h2>
+    <p>No hidden fees. No long contracts. Cancel anytime.</p>
+  </div>
+  <div class="pricing-grid">
+    <div class="price-card">
+      <h3>🏪 AI Front Desk</h3>
+      <div class="price">£497 <span>/month</span></div>
+      <div class="price-desc">Perfect for small businesses wanting 24/7 lead capture</div>
+      <ul>
+        <li>AI chatbot on your website</li>
+        <li>Automated email follow-ups</li>
+        <li>Lead capture &amp; notifications</li>
+        <li>Monthly performance report</li>
+        <li>Email &amp; chat support</li>
+      </ul>
+      <a href="#cta" class="btn btn-outline" style="width:100%;text-align:center;">Get Started →</a>
+    </div>
+    <div class="price-card featured">
+      <div class="price-badge">Most Popular</div>
+      <h3>🚀 AI Growth Engine</h3>
+      <div class="price">£997 <span>/month</span></div>
+      <div class="price-desc">For businesses ready to scale their lead generation</div>
+      <ul>
+        <li>Everything in AI Front Desk</li>
+        <li>CRM setup &amp; lead scoring</li>
+        <li>Google review automation</li>
+        <li>Social media content calendar</li>
+        <li>Appointment booking system</li>
+        <li>Priority support</li>
+      </ul>
+      <a href="#cta" class="btn" style="width:100%;text-align:center;">Get Started →</a>
+    </div>
+    <div class="price-card">
+      <h3>🏢 AI Operations</h3>
+      <div class="price">£1,997 <span>/month</span></div>
+      <div class="price-desc">Full automation suite for growing teams</div>
+      <ul>
+        <li>Everything in Growth Engine</li>
+        <li>Customer support automation</li>
+        <li>Internal workflow automation</li>
+        <li>Invoicing &amp; scheduling</li>
+        <li>Dedicated WhatsApp support</li>
+        <li>Weekly strategy calls</li>
+      </ul>
+      <a href="#cta" class="btn btn-outline" style="width:100%;text-align:center;">Get Started →</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section>
+<div class="container">
+  <div class="section-title">
+    <h2>What Our Clients Say</h2>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <blockquote>"We went from missing 35% of calls to capturing every single enquiry. The chatbot paid for itself in the first week. Our bookings are up 40% and I finally have time to focus on patient care."</blockquote>
+      <div class="author"><strong>Dr. Sarah Chen</strong> · <span>Bright Smile Dental, London</span></div>
+    </div>
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <blockquote>"I used to spend 2 hours every morning copying data between spreadsheets and sending follow-up emails. Now it's all automated. I genuinely don't know how we managed before."</blockquote>
+      <div class="author"><strong>Mark Thompson</strong> · <span>Thompson & Co Estate Agents, Bristol</span></div>
+    </div>
+    <div class="testimonial">
+      <div class="stars">★★★★★</div>
+      <blockquote>"The email sequences alone generated £8,000 in the first month from leads we would have lost. The team understood our business and built exactly what we needed — no fluff."</blockquote>
+      <div class="author"><strong>Rachel Osei</strong> · <span>GlowUp Studio, Manchester</span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="bg-deep">
+<div class="container">
+  <div class="section-title">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-question">How quickly can you set everything up?</button>
+      <div class="faq-answer"><p>Most projects are live within 5–7 working days. Simple chatbots can be done in 2–3 days. We'll give you a clear timeline during your free audit.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Do I need any technical knowledge?</button>
+      <div class="faq-answer"><p>None at all. We handle everything — building, testing, deployment, and training. You'll get a simple dashboard and we'll walk you through it on a video call.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">What if I already have a website / CRM / email tool?</button>
+      <div class="faq-answer"><p>We work with what you've got. Our automations integrate with 1,000+ apps including HubSpot, Salesforce, Mailchimp, Google Workspace, Slack, Shopify, Xero, and many more.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Is there a minimum contract?</button>
+      <div class="faq-answer"><p>We recommend a 3-month commitment to see real results, but there's no lock-in. You can cancel monthly with 30 days' notice.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">What's included in the free AI audit?</button>
+      <div class="faq-answer"><p>We review your website, customer journey, and current processes. You'll get a personalised report showing where AI can save time, capture more leads, and increase revenue — with specific recommendations and expected ROI. No obligation, no hard sell.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Will the chatbot sound robotic?</button>
+      <div class="faq-answer"><p>Not at all. We train it on your specific business information, FAQs, and tone of voice. Most customers won't realise they're talking to AI until you tell them.</p></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CTA -->
+<section id="cta" class="cta-section">
+<div class="container">
+  <h2>Ready to Automate Your Business?</h2>
+  <p>Book a free 15-minute AI audit. We'll show you exactly how much time and money you're leaving on the table — and how to fix it.</p>
+  <a href="mailto:hello@automateai.co.uk?subject=Free%20AI%20Audit%20Request" class="btn" style="font-size:1.1rem;padding:16px 40px;">Book Your Free AI Audit →</a>
+  <p style="margin-top:16px;font-size:0.85rem;color:var(--gray-500);">No obligation · No credit card · 15 minutes</p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+  <p>© 2026 AutomateAI. All rights reserved. · <a href="mailto:hello@automateai.co.uk">hello@automateai.co.uk</a></p>
+</div>
+</footer>
+
+<script>
+document.querySelectorAll('.faq-question').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item=btn.parentElement;
+    const answer=item.querySelector('.faq-answer');
+    const isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-answer').style.maxHeight=null;});
+    if(!isOpen){item.classList.add('open');answer.style.maxHeight=answer.scrollHeight+'px';}
+  });
+});
+</script>
+
+</body>
+</html>
