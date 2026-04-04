@@ -338,8 +338,66 @@ footer { padding:40px 0; border-top:1px solid rgba(255,255,255,0.06); text-align
 <div class="container">
   <h2>Ready to Automate Your Business?</h2>
   <p>Book a free 15-minute AI audit. We'll show you exactly how much time and money you're leaving on the table — and how to fix it.</p>
-  <a href="mailto:hello@automateai.co.uk?subject=Free%20AI%20Audit%20Request" class="btn" style="font-size:1.1rem;padding:16px 40px;">Book Your Free AI Audit →</a>
-  <p style="margin-top:16px;font-size:0.85rem;color:var(--gray-500);">No obligation · No credit card · 15 minutes</p>
+  
+  <div style="max-width:500px;margin:0 auto;">
+    <form id="audit-form" action="https://formsubmit.co/andrisbruvelis@gmail.com" method="POST" style="text-align:left;">
+      <input type="hidden" name="_subject" value="🔔 New AI Audit Request!">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://andrisbruvelis-glitch.github.io/automateai-landing/thankyou.html">
+      <input type="hidden" name="source" value="landing-page">
+      
+      <div style="margin-bottom:16px;">
+        <label style="display:block;color:var(--gray-400);font-size:0.85rem;margin-bottom:6px;">Your Name *</label>
+        <input type="text" name="name" required placeholder="e.g. Sarah Chen" style="width:100%;padding:12px 16px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;color:var(--white);font-size:1rem;font-family:inherit;outline:none;transition:border 0.2s;" onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+      </div>
+      
+      <div style="margin-bottom:16px;">
+        <label style="display:block;color:var(--gray-400);font-size:0.85rem;margin-bottom:6px;">Business Email *</label>
+        <input type="email" name="email" required placeholder="sarah@brightsmile.co.uk" style="width:100%;padding:12px 16px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;color:var(--white);font-size:1rem;font-family:inherit;outline:none;transition:border 0.2s;" onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+      </div>
+      
+      <div style="margin-bottom:16px;">
+        <label style="display:block;color:var(--gray-400);font-size:0.85rem;margin-bottom:6px;">Phone Number</label>
+        <input type="tel" name="phone" placeholder="07700 900123" style="width:100%;padding:12px 16px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;color:var(--white);font-size:1rem;font-family:inherit;outline:none;transition:border 0.2s;" onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+      </div>
+      
+      <div style="margin-bottom:16px;">
+        <label style="display:block;color:var(--gray-400);font-size:0.85rem;margin-bottom:6px;">Your Website URL</label>
+        <input type="url" name="website" placeholder="https://yourwebsite.co.uk" style="width:100%;padding:12px 16px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;color:var(--white);font-size:1rem;font-family:inherit;outline:none;transition:border 0.2s;" onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'">
+      </div>
+      
+      <div style="margin-bottom:16px;">
+        <label style="display:block;color:var(--gray-400);font-size:0.85rem;margin-bottom:6px;">What are you most interested in?</label>
+        <select name="interest" style="width:100%;padding:12px 16px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;color:var(--white);font-size:1rem;font-family:inherit;outline:none;-webkit-appearance:none;">
+          <option value="AI Chatbot" style="background:var(--navy);">🤖 AI Chatbot for my website</option>
+          <option value="Workflow Automation" style="background:var(--navy);">⚡ Workflow Automation</option>
+          <option value="Email Automation" style="background:var(--navy);">📧 Email Automation</option>
+          <option value="Full Package" style="background:var(--navy);">🚀 Full AI Package</option>
+          <option value="Not Sure" style="background:var(--navy);">🤔 Not sure yet — just want the audit</option>
+        </select>
+      </div>
+      
+      <div style="margin-bottom:24px;">
+        <label style="display:block;color:var(--gray-400);font-size:0.85rem;margin-bottom:6px;">Anything else you'd like us to know?</label>
+        <textarea name="message" rows="3" placeholder="Tell us about your business and what you'd like to automate..." style="width:100%;padding:12px 16px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:8px;color:var(--white);font-size:1rem;font-family:inherit;outline:none;resize:vertical;transition:border 0.2s;" onfocus="this.style.borderColor='var(--blue)'" onblur="this.style.borderColor='rgba(255,255,255,0.1)'"></textarea>
+      </div>
+      
+      <button type="submit" id="submit-btn" class="btn" style="width:100%;text-align:center;font-size:1.1rem;padding:16px;">
+        Get Your Free AI Audit →
+      </button>
+    </form>
+    
+    <!-- Success message (hidden by default) -->
+    <div id="form-success" style="display:none;text-align:center;padding:40px 20px;">
+      <div style="font-size:3rem;margin-bottom:16px;">🎉</div>
+      <h3 style="color:var(--white);font-size:1.4rem;margin-bottom:12px;">You're In! We'll Be In Touch Shortly.</h3>
+      <p style="color:var(--gray-400);margin-bottom:8px;">We've received your request and are already reviewing your business.</p>
+      <p style="color:var(--gray-400);">Expect a personalised AI audit in your inbox within <strong style="color:var(--white);">24 hours</strong>.</p>
+    </div>
+  </div>
+  
+  <p style="margin-top:16px;font-size:0.85rem;color:var(--gray-500);">No obligation · No credit card · Takes 30 seconds</p>
 </div>
 </section>
 
@@ -351,6 +409,7 @@ footer { padding:40px 0; border-top:1px solid rgba(255,255,255,0.06); text-align
 </footer>
 
 <script>
+// FAQ toggles
 document.querySelectorAll('.faq-question').forEach(btn=>{
   btn.addEventListener('click',()=>{
     const item=btn.parentElement;
@@ -359,6 +418,34 @@ document.querySelectorAll('.faq-question').forEach(btn=>{
     document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-answer').style.maxHeight=null;});
     if(!isOpen){item.classList.add('open');answer.style.maxHeight=answer.scrollHeight+'px';}
   });
+});
+
+// Form submission with AJAX
+const form=document.getElementById('audit-form');
+const successDiv=document.getElementById('form-success');
+const submitBtn=document.getElementById('submit-btn');
+
+form.addEventListener('submit',async(e)=>{
+  e.preventDefault();
+  submitBtn.textContent='Sending...';
+  submitBtn.disabled=true;
+  submitBtn.style.opacity='0.7';
+  
+  try {
+    const data=new FormData(form);
+    const res=await fetch(form.action,{method:'POST',body:data,headers:{'Accept':'application/json'}});
+    if(res.ok){
+      form.style.display='none';
+      successDiv.style.display='block';
+    } else {
+      throw new Error('Form submission failed');
+    }
+  } catch(err){
+    submitBtn.textContent='Get Your Free AI Audit →';
+    submitBtn.disabled=false;
+    submitBtn.style.opacity='1';
+    alert('Something went wrong. Please try again or email us directly at hello@automateai.co.uk');
+  }
 });
 </script>
 
